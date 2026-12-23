@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+dist/
+coverage/
+atlas-credentials.env
+backend/.env
+frontend/.env
+backend/node_modules
+frontend/node_modules
